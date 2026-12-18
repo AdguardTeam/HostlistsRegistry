@@ -1,9 +1,9 @@
 !
 ! Title: HaGeZi's Windows/Office Tracker Blocklist
 ! Description: Blocks Windows/Office native broadband trackers that track your activity.
-! Version: 1.0.1.43
+! Version: 1.0.1.44
 ! Homepage: https://github.com/hagezi/dns-blocklists
-! Last modified: 2026-12-12T16:12:52.658Z
+! Last modified: 2026-12-18T23:08:08.110Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -45,7 +45,8 @@
 ||raka.bing.com^
 ||c.bingapis.com^
 ||measure.office.net.edgesuite.net^
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
+||js.monitor.azure.com.homeonair.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net.homeonair.net^
 ||auc-visio-telemetry.officeapps.live.com^
 ||brc-visio-telemetry.officeapps.live.com^
@@ -140,6 +141,7 @@
 ||rad.live.com^
 ||ssw.live.com^
 ||watson.live.com^
+||measure.office.net.wifi.microdoc.com^
 ||logs.appsource.microsoft.com^
 ||pipe.aria.microsoft.com^
 ||collector.azure.microsoft.cloud^
@@ -223,7 +225,6 @@
 ||s-ring-fallback.msedge.net^
 ||t-ring.msedge.net^
 ||t-ring-fallback.msedge.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^
 ||t-ring-trafficshield.msedge.net^
