@@ -1,0 +1,21 @@
+{
+  "name": "HaGeZi's TikTok Tracker Blocklist",
+  "description": "Blocks TikTok native trackers and fingerprinting built into devices, services, and operating systems that track your activity.",
+  "homepage": "https://github.com/hagezi/dns-blocklists",
+  "sources": [
+    {
+      "name": "HaGeZi's TikTok Tracker Blocklist",
+      "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.txt",
+      "type": "adblock",
+      "transformations": [
+        "RemoveModifiers",
+        "Validate"
+      ]
+    }
+  ],
+  "transformations": [
+    "RemoveComments",
+    "Deduplicate",
+    "Compress"
+  ]
+}
