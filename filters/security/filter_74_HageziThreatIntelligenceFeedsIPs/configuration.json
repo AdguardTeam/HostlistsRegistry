@@ -1,0 +1,21 @@
+{
+  "name": "HaGeZi's Threat Intelligence Feeds - IPs",
+  "description": "IPv4 version of HaGeZi's Threat Intelligence Feeds. Blocks domains that resolve to malicious IP addresses. For full protection in AdGuard Home, disable IPv6 resolution.",
+  "homepage": "https://github.com/hagezi/dns-blocklists",
+  "sources": [
+    {
+      "name": "HaGeZi's Threat Intelligence Feeds - IPs",
+      "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif-ips.txt",
+      "type": "adblock",
+      "transformations": [
+        "RemoveModifiers",
+        "ValidateAllowIp"
+      ]
+    }
+  ],
+  "transformations": [
+    "RemoveComments",
+    "Deduplicate",
+    "Compress"
+  ]
+}
