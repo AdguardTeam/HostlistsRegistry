@@ -1,9 +1,9 @@
 !
 ! Title: HaGeZi's DNS Rebind Protection
 ! Description: DNS Rebind Protection is a security mechanism that prevents attackers from manipulating DNS responses to make a domain resolve to private or local IP addresses, thereby blocking malicious scripts from accessing internal networks through DNS rebinding attacks.
-! Version: 1.0.0.12
+! Version: 1.0.0.13
 ! Homepage: https://github.com/hagezi/dns-blocklists
-! Last modified: 2026-11-23T09:16:48.888Z
+! Last modified: 2026-12-23T06:15:55.780Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -19,6 +19,18 @@
 /^fe[89ab][0-9a-f]:/
 /^::1$/
 /^::$/
+||localhost^
+||ip6-localhost^
+||ip6-loopback^
+@@||home.arpa^
+@@||internal^
+@@||lan^
+@@||local^
+@@||localdomain^
+@@||home^
+@@||corp^
+@@||intranet^
+@@||private^
 @@||ipv4only.arpa^
 @@||3gppnetwork.org^
 @@||fritz.box^
