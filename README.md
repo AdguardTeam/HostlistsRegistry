@@ -38,6 +38,7 @@ Some of these blocklists are automatically [converted](https://github.com/Adguar
   - if there is no repository on GitHub, the number of reported issues and discussions should be at least 10 per month.
   - the blocklist should be actively supported for at least 6 months.
 - The blocklist should be regularly updated with at least 10 updates per month.
+- The blocklist must not share more than 80% of its rules with any blocklist that is already in the registry.
 - Previously added blocklists that haven't received any support for a year will be removed. We reserve the right to remove the blocklist earlier, depending on circumstances.
 - If the blocklist contains too many problematic rules, it will not be added. A rule is considered problematic if it causes false positives or otherwise displays unitended behavior. Decisions about blocklists with problematic rules are arbitrary and there may be exceptions.
 - If the blocklist intentionally blocks or restricts access to a service for no reason other than being a reflection of the filter author's opinion, the blocklist will not get added, or will get removed if already added.
