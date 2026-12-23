@@ -48,6 +48,15 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL
+      description: Enter the direct URL of the blocklist file.
+      placeholder: https://example.com/blocklist.txt
+    validations:
+      required: true
+
   - type: textarea
     id: comments
     attributes:
