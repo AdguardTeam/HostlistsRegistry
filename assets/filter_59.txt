@@ -1,12 +1,13 @@
 !
 ! Title: AdGuard DNS Popup Hosts filter
 ! Description: Filter includes rules for sites that open in a new window, composed from AdGuard, EasyList, ABPindo filters and improved for compatibility with DNS-level pop-up blocking.
-! Version: 1.0.19.2
+! Version: 1.0.19.3
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
-! Last modified: 2026-12-21T14:10:48.158Z
+! Last modified: 2026-12-25T08:13:31.661Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
+||kastropolites.com^$dnsrewrite=ad-block.dns.adguard.com
 ||ipfounder.net^$dnsrewrite=ad-block.dns.adguard.com
 ||heroagigo.com^$dnsrewrite=ad-block.dns.adguard.com
 ||plump-plastic.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -256,6 +257,7 @@
 ||ak-is2.net^$dnsrewrite=ad-block.dns.adguard.com
 ||albonsa.com^$dnsrewrite=ad-block.dns.adguard.com
 ||alexatracker.com^$dnsrewrite=ad-block.dns.adguard.com
+||allblock.app^$dnsrewrite=ad-block.dns.adguard.com
 ||animeloundry.com^$dnsrewrite=ad-block.dns.adguard.com
 ||antiadblocksystems.com^$dnsrewrite=ad-block.dns.adguard.com
 ||appointeeivyspongy.com^$dnsrewrite=ad-block.dns.adguard.com
