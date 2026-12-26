@@ -1,0 +1,21 @@
+{
+  "name": "HaGeZi's Social Networks Blocklist",
+  "description": "Blocks social networks like Facebook, Instagram, TikTok, X (formerly Twitter), Snapchat, and others. Does not block messaging apps like WhatsApp or streaming platforms like Twitch.",
+  "homepage": "https://github.com/hagezi/dns-blocklists",
+  "sources": [
+    {
+      "name": "HaGeZi's Social Networks Blocklist",
+      "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/social.txt",
+      "type": "adblock",
+      "transformations": [
+        "RemoveModifiers",
+        "Validate"
+      ]
+    }
+  ],
+  "transformations": [
+    "RemoveComments",
+    "Deduplicate",
+    "Compress"
+  ]
+}
