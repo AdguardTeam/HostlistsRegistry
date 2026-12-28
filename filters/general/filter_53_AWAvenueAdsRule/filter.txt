@@ -1,9 +1,9 @@
 !
 ! Title: AWAvenue Ads Rule
 ! Description: Use Adblock syntax to fight against various advertising SDKs in Android applications from the network level , prevent them from loading.
-! Version: 1.0.15.90
+! Version: 1.0.15.91
 ! Homepage: https://awavenue.top/
-! Last modified: 2026-12-28T18:12:02.635Z
+! Last modified: 2026-12-28T19:08:35.799Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -153,6 +153,7 @@
 ||adstextview.qq.com^
 ||adstore-1252524079.file.myqcloud.com^
 ||adstore-index-1252524079.file.myqcloud.com^
+||adstrategy.biz.weibo.com^
 ||adstudio-assets.scdn.co^
 ||adtago.s3.amazonaws.com^
 ||adtrack.quark.cn^
@@ -203,6 +204,7 @@
 ||analysis.chatglm.cn^
 ||analysis.yozocloud.cn^
 ||analytics-api.samsunghealthcn.com^
+||analytics.map.qq.com^
 ||analytics.oceanengine.com^
 ||analytics.pinterest.com^
 ||analytics.pointdrive.linkedin.com^
@@ -268,6 +270,7 @@
 ||bdapi-in-ads.realmemobile.com^
 ||bdapi.ads.oppomobile.com^
 ||bdcdncnc.inter.71edge.com^
+||bdlog.tanx.com^
 ||beacon-api.aliyuncs.com^
 ||beacon.qq.com^
 ||beaconcdn.qq.com^
@@ -277,13 +280,14 @@
 ||bgg.baidu.com^
 ||bianxian.com^
 ||bid.shanghailingye.cn^
-||biz.weibo.com^
 ||bj-td-menta-01-callback.advlion.com^
 ||bj.ad.track.66mobi.com^
 ||books-analytics-events.apple.com^
 ||boost-cmp.hismarttv.com^
 ||bootpreload.uve.weibo.com^
+||bootrealtime.uve.weibo.com^
 ||brandadsstatic.vivo.com.cn^
+||brandvideo.biz.weibo.com^
 ||browser.events.data.msn.cn^
 ||browser.events.data.msn.com^
 ||browsercfg-drcn.cloud.dbankcloud.cn^
@@ -314,6 +318,7 @@
 ||cdn.ynuf.aliapp.org^
 ||cfg.imtt.qq.com^
 ||chat1.jd.com^
+||cheka.biz.weibo.com^
 ||chiq-cloud.com^
 ||ck.ads.oppomobile.com^
 ||click.chinaliftoff.io^
@@ -384,6 +389,7 @@
 ||events.reddit.com^
 ||events.redditmedia.com^
 ||eventv1.leidong.rayenergytech.com^
+||ex.m.jd.com^
 ||fancyapi.com^
 ||fclog.baidu.com^
 ||feed-image.baidu.com^
@@ -459,6 +465,7 @@
 ||ifacelog.iqiyi.com^
 ||ifs.tanx.com^
 ||ii.gdt.qq.com^
+||im-x.jd.com^
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
@@ -487,6 +494,7 @@
 ||jpush.html5.qq.com^
 ||jpush.io^
 ||jswebcollects.kugou.com^
+||kadmimage.biz.weibo.com^
 ||kde.qq.com^
 ||kepler.jd.com^
 ||kl.67it.com^
@@ -655,6 +663,8 @@
 ||pms.mb.qq.com^
 ||policy.video.ptqy.gitv.tv^
 ||pos.baidu.com^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prom-sdkv2.jysper.net^
 ||promotion-partner.kuaishou.com^
 ||proxy.advp.apple.com^
@@ -709,13 +719,17 @@
 ||sdk.hzzfcm.com^
 ||sdk.markmedia.com.cn^
 ||sdk.mobads.adwangmai.com^
+||sdkaction.biz.weibo.com^
 ||sdkapp.uve.weibo.com^
 ||sdkauth.hpplay.cn^
+||sdkclick.biz.weibo.com^
+||sdkclick.uve.weibo.com^
 ||sdkconf.avlyun.com^
 ||sdkconfig.ad.intl.xiaomi.com^
 ||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkconfig.video.qq.com^
+||sdkmonitor.biz.weibo.com^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkreport.e.qq.com^
 ||sdktmp.hubcloud.com.cn^
@@ -731,6 +745,7 @@
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
 ||sf16-static.i18n-pglstatp.com^
+||sh.jd.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -757,6 +772,7 @@
 ||stg-data.ads.heytapmobi.com^
 ||stun.hitv.com^
 ||success.ctobsnssdk.com^
+||sugar.zhihu.com^
 ||supply.inmobicdn.net^
 ||sv-video.play.aiseet.atianqi.com^
 ||syh-imp.cdnjtzy.com^
@@ -804,6 +820,7 @@
 ||tnc3-bjlgy.toutiaoapi.com^
 ||tobapplog.ctobsnssdk.com^
 ||toblog.ctobsnssdk.com^
+||toblog.volceapplog.com^
 ||tpa-hcdn.iqiyi.com^
 ||tpc.googlesyndication-cn.com^
 ||tpc.googlesyndication.com^
@@ -877,6 +894,7 @@
 ||vipgslb.hpplay.cn^
 ||virusinfo-cloudscan-cn.heytapmobi.com^
 ||vlive.qqvideo.tc.qq.com^
+||vs.biz.weibo.com^
 ||vungle.com^
 ||w.l.qq.com^
 ||w1.askwai.com^
@@ -884,6 +902,8 @@
 ||w1.kskwai.com^
 ||watson.microsoft.com^
 ||watson.telemetry.microsoft.com^
+||wbapp.mobile.sina.cn^
+||wbapp.uve.weibo.com^
 ||wcp.taobao.com^
 ||weather-analytics-events.apple.com^
 ||weather-community-drcn.weather.dbankcloud.cn^
