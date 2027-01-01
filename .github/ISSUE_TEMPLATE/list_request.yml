@@ -16,6 +16,8 @@ body:
           required: true
         - label: The blocklist satisfies [the repo requirements](https://github.com/AdguardTeam/HostlistsRegistry#-what-blocklists-can-be-added-here);
           required: true
+        - label: The blocklist shares no more than 80% of its rules with any existing blocklist;
+          required: true
 
   - type: input
     id: title
